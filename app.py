@@ -1728,7 +1728,7 @@ with gr.Blocks(title="GLOWRA-AI", fill_width=True) as demo:
 
 if __name__ == "__main__":
     demo.queue(max_size=8).launch(
-        server_name="0.0.0.0",
+        server_name=os.environ.get("GRADIO_SERVER_NAME", "127.0.0.1"),
         server_port=int(os.environ.get("PORT", 7860)),
         ssr_mode=False,
         theme=gr.themes.Soft(primary_hue="pink", neutral_hue="slate"),

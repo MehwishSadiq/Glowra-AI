@@ -217,6 +217,7 @@ GEMINI_API_KEY=your_gemini_api_key_here
 python app.py
 ```
 Open `http://127.0.0.1:7860/` in your browser.
+For local development the app binds to `127.0.0.1`. Hosting platforms such as Render must bind to `0.0.0.0`; the included `render.yaml` configures this automatically.
 
 ### 6. Run Tests
 ```bash

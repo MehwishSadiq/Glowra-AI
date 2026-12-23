@@ -7,5 +7,7 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.11.9
+      - key: GRADIO_SERVER_NAME
+        value: 0.0.0.0
       - key: GEMINI_API_KEY
         sync: false
