@@ -308,5 +308,5 @@ No `LICENSE` file is currently included in this repository. All rights remain wi
 
 ## Author
 
-**ShumailaMaryam062**
-- GitHub: [@ShumailaMaryam062](https://github.com/ShumailaMaryam062/Glowra-AI)
+**Mehwish Sadiq**
+- GitHub: [@mehwishsadiq](https://github.com/Mehwish213/Glowra-AI)
